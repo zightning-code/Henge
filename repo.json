@@ -1,10 +1,10 @@
 {
-  "name": "Henge",
-  "identifier": "dev.itslevii.henge",
-  "subtitle": "macOS on your iPhone and iPad.",
-  "description": "Henge's own source. Add it in SideStore or AltStore to install Henge and get its updates.",
+  "name": "Henge (perf-build)",
+  "identifier": "com.zightning.henge.repo",
+  "subtitle": "Custom perf-build fork of Henge",
+  "description": "Henge (perf-build) source. Add it in SideStore or AltStore to install Henge and get its updates.",
   "iconURL": "https://raw.githubusercontent.com/Leviidev/Henge/main/docs/icon.png",
-  "website": "https://github.com/Leviidev/Henge",
+  "website": "https://github.com/zightning-code/Henge",
   "tintColor": "#2E6BFF",
   "featuredApps": [
     "com.henge.app"
@@ -13,8 +13,8 @@
     {
       "name": "Henge",
       "bundleIdentifier": "com.henge.app",
-      "developerName": "Leviidev",
-      "subtitle": "macOS on your iPhone and iPad.",
+      "developerName": "zightning-code",
+      "subtitle": "Custom perf-build fork of Henge",
       "localizedDescription": "Henge runs macOS on iPhone and iPad with its own emulator. It downloads Apple's restore image and installs macOS right on the device, no Mac needed. Safari and Discord run, and the clipboard and a shared folder work between macOS and the device. It's emulation, so it runs slower than a real Mac. Henge needs JIT (StikDebug, its built-in StikJIT on iOS 26 or later, TrollStore or a jailbreak), iOS 17 or later, an A14 or M1 chip or newer, and about 43 GB free.",
       "iconURL": "https://raw.githubusercontent.com/Leviidev/Henge/main/docs/icon.png",
       "tintColor": "#2E6BFF",
@@ -26,6 +26,15 @@
         "https://raw.githubusercontent.com/Leviidev/Henge/main/Screenshots/ipad.jpg"
       ],
       "versions": [
+        {
+          "version": "0.3.1",
+          "buildVersion": "102",
+          "date": "2026-11-27T15:31:00Z",
+          "localizedDescription": "Custom perf-build with merged performance PRs.",
+          "downloadURL": "https://github.com/zightning-code/Henge/releases/download/perf-latest/Henge.ipa",
+          "size": 9665902,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.3.0",
           "buildVersion": "101",

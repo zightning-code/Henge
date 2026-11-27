@@ -17,6 +17,9 @@ name: Build Henge IPA
 on:
   workflow_dispatch: {}
 
+permissions:
+  contents: write
+
 env:
   HUSK: ${{ github.workspace }}/Husk
   # The Makefile takes its slirp headers from IOS_DEPS, not HUSK:
@@ -118,3 +121,11 @@ jobs:
           name: Henge-tipa-${{ github.sha }}
           path: /Users/runner/Desktop/Henge.tipa
           if-no-files-found: error
+
+      - name: Publish IPA to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: perf-latest
+          name: Henge perf-build (Latest)
+          files: /Users/runner/Desktop/Henge.ipa
+          make_latest: true
